@@ -64,7 +64,7 @@ function blob_fixup() {
             ;;
         system/priv-app/MiuiCamera/MiuiCamera.apk)
             [ "$2" = "" ] && return 0
-            apktool_patch "${2}" "$MY_DIR/patches"
+            apktool_patch "${2}" "$MY_DIR/patches" -r
             split --bytes=20M -d "$2" "$2".part
             ;;
        *)

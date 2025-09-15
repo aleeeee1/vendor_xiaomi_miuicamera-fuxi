@@ -1,0 +1,34 @@
+From 3b47d2ff9a951af6fd4b9d78b1cbf254b9918165 Mon Sep 17 00:00:00 2001
+From: lolipuru <banstellazz@gmail.com>
+Date: Wed, 10 Sep 2025 01:01:30 +0000
+Subject: [PATCH 4/4] 4
+
+---
+ smali/a0/m5.smali | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+diff --git a/smali/a0/m5.smali b/smali/a0/m5.smali
+index 1967866d6..17e2d9de7 100644
+--- a/smali/a0/m5.smali
++++ b/smali/a0/m5.smali
+@@ -89,7 +89,7 @@
+ 
+     const/4 v4, 0x0
+ 
+-    const-string v5, "com.android.camera.action.REVIEW"
++    const-string v5, "android.provider.action.REVIEW"
+ 
+     if-eqz v1, :cond_0
+ 
+@@ -127,7 +127,7 @@
+     :cond_1
+     new-array v1, v4, [Ljava/lang/Object;
+ 
+-    const-string v6, "gotoGallery: com.android.camera.action.REVIEW"
++    const-string v6, "gotoGallery: android.provider.action.REVIEW"
+ 
+     invoke-static {v3, v6, v1}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
+ 
+-- 
+2.43.0
+

@@ -1,0 +1,25 @@
+From ea6841540e5161ef97cb7ccb20dec57dd0b479c5 Mon Sep 17 00:00:00 2001
+From: lolipuru <banstellazz@gmail.com>
+Date: Wed, 10 Sep 2025 00:54:11 +0000
+Subject: [PATCH 2/4] 2
+
+---
+ smali_classes4/zr/a.smali | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/smali_classes4/zr/a.smali b/smali_classes4/zr/a.smali
+index 2d1490119..32cc9ccd7 100644
+--- a/smali_classes4/zr/a.smali
++++ b/smali_classes4/zr/a.smali
+@@ -35,7 +35,7 @@
+ 
+     invoke-virtual {v0, v1}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
+ 
+-    move-result v0
++    const/4 v0, 0x1
+ 
+     sput-boolean v0, Lzr/a;->a:Z
+ 
+-- 
+2.43.0
+
